@@ -8,6 +8,9 @@ package:
 source:
   url: https://gitlab.cern.ch/dmc/{{ name }}/-/archive/v{{ version }}/{{ name }}-v{{ version }}.tar.gz
   sha256: c1e2ea7b141ed318182422fcbc5455a1172adca27232e2f806f35216f8084e9e
+  patches:
+    # CMake 4 refuses cmake_minimum_required(VERSION 2.6); not yet fixed upstream
+    - 0001-Require-CMake-3.5.patch
 
 build:
   number: 0
