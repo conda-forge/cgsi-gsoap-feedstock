@@ -16,7 +16,7 @@ source:
     - 0001-Require-CMake-3.5.patch
 
 build:
-  number: 0
+  number: 1
   skip: win
 
 requirements:
